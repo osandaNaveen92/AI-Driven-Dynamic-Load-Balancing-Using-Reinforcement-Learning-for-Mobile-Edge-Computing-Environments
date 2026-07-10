@@ -1,0 +1,2 @@
+# AI-Driven-Dynamic-Load-Balancing-Using-Reinforcement-Learning-for-Mobile-Edge-Computing-Environments
+ AI-driven dynamic load balancing framework for MEC environments using a Trend-Aware LSTM-Assisted Dueling Double Deep Q-Network (DDQN). The proposed system realizes proactive and adaptive task allocation across the heterogeneous edge servers by Long Short Term Memory (LSTM) workload prediction with reinforcement learning. 
